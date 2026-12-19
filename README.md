@@ -2,6 +2,12 @@
 
 Secure remote supervision, edge computing and redundant telecommunications backbone in Cisco Packet Tracer.
 
+## Network topology
+
+![Cisco Packet Tracer topology showing the industrial fire alarm scenario](assets/topology.png)
+
+[Open the Packet Tracer simulation](simulation/Industrial_IIoT_Network.pkt)
+
 ## Architecture
 A home operator reaches the factory IoT server through a site-to-site IPsec VPN over simulated cellular access and a four-router optical OSPF ring (Brno, Ostrava, Poděbrady and Praha). The factory uses a C819 router, a 2960 switch, four VLANs, a local IoT server and an embedded fire-scenario controller.
 
@@ -20,7 +26,7 @@ A home operator reaches the factory IoT server through a site-to-site IPsec VPN 
 - [Reliability](documentation/reliability-analysis.md)
 
 ## Scope
-Educational simulation, not a certified fire protection system or production network. Results are author-reported. The original Packet Tracer binary is withheld pending credential review. Public IP ranges are simulated, not assigned to this project.
+Educational simulation, not a certified fire protection system or production network. Results are author-reported. The Packet Tracer simulation is available below. Its embedded credentials have not been independently audited. Use only in an isolated lab. Public IP ranges are simulated, not assigned to this project.
 
 ## Visual results
 

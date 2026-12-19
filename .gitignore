@@ -1,4 +1,5 @@
 *.pkt
+!simulation/Industrial_IIoT_Network.pkt
 *.zip
 *.key
 *.pem
