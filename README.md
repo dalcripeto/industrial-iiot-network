@@ -21,3 +21,20 @@ A home operator reaches the factory IoT server through a site-to-site IPsec VPN 
 
 ## Scope
 Educational simulation, not a certified fire protection system or production network. Results are author-reported. The original Packet Tracer binary is withheld pending credential review. Public IP ranges are simulated, not assigned to this project.
+
+## Visual results
+
+![OSPF recovery comparison](assets/charts/ospf-recovery.svg)
+
+![RTT comparison](assets/charts/rtt.svg)
+
+## Project resources
+- [Logical topology](documentation/architecture.md)
+- [Original MCU source](firmware/industrial_controller.py)
+- [Sanitized Cisco configurations](configurations/)
+- [70 test cases](tests/test-cases.csv)
+- [Raw RTT summary](tests/experimental-results.csv)
+- [OSPF measurements](tests/ospf-recovery.csv)
+
+## License
+[MIT](LICENSE) applies to original project code and documentation, not Cisco software or third-party assets.
