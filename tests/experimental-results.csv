@@ -1,0 +1,5 @@
+scenario,min_rtt_ms,mean_rtt_ms,max_rtt_ms,sent,received,notes
+LAN,0,4,1,4,4,Inconsistent mean; unverified
+WAN,28,46,69,5,5,
+VPN,26,56,110,4,4,
+Alternative path,43,59,86,4,4,
